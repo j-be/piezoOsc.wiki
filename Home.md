@@ -8,9 +8,8 @@ The basic idea was to use the piezosensors features to craft a simple drum-pad. 
 
 ## Setup
 
-To work with the piezosensor we used an Arduino for communication and peak-detection and a potentiometer as a parallel resistance, which enables us to easily calibrate the sensitivity of the sensor.
-
-
+To work with the piezosensor we used an Arduino for communication and peak-detection and a potentiometer as a parallel resistance, which enables us to easily calibrate the sensitivity of the sensor. After a positive peak was detected the arduino packs a trigger message into a open sound control package (OSC) and sends it to a server on a computer with a pure data (PD) patch receiving the message and playing a drum-kit sample after a successfully reading the message. Contained in the message we send the sample volume as additional information which is calculated from the hit intensity.
 
 ## Code
 
+Where the magic happens. Given our limitations it was not easy to implement a clean peak-detection. A simple local maxima detection was our naive first approach. Turned out that the noise and the after post-pulse oscillation contained also local maxima which triggered multiple bangs on our sound-system.
