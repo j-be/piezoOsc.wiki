@@ -1,8 +1,8 @@
 # Arduino
 
-## [OSCMessage](https://github.com/CNMAT/OSC)
+## Libraries 
 
-Enables the arduino to send OSC packages over the its serial port.
+* [OSCMessage](https://github.com/CNMAT/OSC): Enables the arduino to send OSC packages over the its serial port.
 
 # Pure Data
 
